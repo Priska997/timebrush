@@ -1,0 +1,257 @@
+{
+  "version": 1,
+  "seed": "0x54425231",
+  "demos": [
+    {
+      "id": "crowd-street",
+      "title": "Busy Street",
+      "subtitle": "Handheld street · never empty in any frame",
+      "fps": 24,
+      "frameCount": 240,
+      "duration": 10,
+      "width": 1920,
+      "height": 1080,
+      "workWidth": 960,
+      "workHeight": 540,
+      "mp4": "demos/crowd-street.mp4",
+      "webm": "demos/crowd-street.webm",
+      "poster": "demos/crowd-street-poster.jpg",
+      "sampleIndices": [
+        6,
+        18,
+        30,
+        42,
+        54,
+        66,
+        78,
+        90,
+        102,
+        114,
+        126,
+        138,
+        150,
+        162,
+        174,
+        186,
+        198,
+        210,
+        222,
+        234
+      ],
+      "posterSampleIndex": 0,
+      "posterFrame": 6,
+      "inspectPoints": [
+        {
+          "id": "crosswalk-wheel",
+          "label": "Crosswalk beneath wheel",
+          "x": 663,
+          "y": 463
+        },
+        {
+          "id": "mid-walkway",
+          "label": "Walkway behind pedestrian",
+          "x": 204,
+          "y": 368
+        }
+      ],
+      "sha256": {
+        "mp4": "97ba8751593c79f785c32b94986f68656fd9e320895f30c3303724dc09267f45",
+        "webm": "6fce26f1bc14036da5bd6c926c1b55e5f9b8630330201a09ac500441c9b69007",
+        "poster": "ed210cd7d14b9fa520b622acd0e18b960250b49ed04a753c682fbec212bcd74f"
+      }
+    },
+    {
+      "id": "stride-clone",
+      "title": "Stride Clone",
+      "subtitle": "Fixed bridge · paint 4 poses into one frame",
+      "fps": 24,
+      "frameCount": 192,
+      "duration": 8,
+      "width": 1920,
+      "height": 1080,
+      "workWidth": 960,
+      "workHeight": 540,
+      "mp4": "demos/stride-clone.mp4",
+      "webm": "demos/stride-clone.webm",
+      "poster": "demos/stride-clone-poster.jpg",
+      "sampleIndices": [
+        4,
+        14,
+        24,
+        33,
+        43,
+        52,
+        62,
+        72,
+        81,
+        91,
+        100,
+        110,
+        120,
+        129,
+        139,
+        148,
+        158,
+        168,
+        177,
+        187
+      ],
+      "posterSampleIndex": 7,
+      "posterFrame": 72,
+      "recommendedStrokes": [
+        {
+          "sampleIndex": 3,
+          "frame": 33,
+          "time": 1.375,
+          "brushDiameter": 150,
+          "bbox": {
+            "x": 34,
+            "y": 229,
+            "width": 183,
+            "height": 193
+          },
+          "points": [
+            {
+              "x": 126,
+              "y": 253
+            },
+            {
+              "x": 126,
+              "y": 330
+            },
+            {
+              "x": 126,
+              "y": 406
+            }
+          ]
+        },
+        {
+          "sampleIndex": 7,
+          "frame": 72,
+          "time": 3,
+          "brushDiameter": 150,
+          "bbox": {
+            "x": 289,
+            "y": 232,
+            "width": 114,
+            "height": 190
+          },
+          "points": [
+            {
+              "x": 346,
+              "y": 256
+            },
+            {
+              "x": 346,
+              "y": 331
+            },
+            {
+              "x": 346,
+              "y": 406
+            }
+          ]
+        },
+        {
+          "sampleIndex": 12,
+          "frame": 120,
+          "time": 5,
+          "brushDiameter": 150,
+          "bbox": {
+            "x": 536,
+            "y": 230,
+            "width": 182,
+            "height": 192
+          },
+          "points": [
+            {
+              "x": 627,
+              "y": 254
+            },
+            {
+              "x": 627,
+              "y": 330
+            },
+            {
+              "x": 627,
+              "y": 406
+            }
+          ]
+        },
+        {
+          "sampleIndex": 16,
+          "frame": 158,
+          "time": 6.583333333333333,
+          "brushDiameter": 150,
+          "bbox": {
+            "x": 765,
+            "y": 230,
+            "width": 133,
+            "height": 192
+          },
+          "points": [
+            {
+              "x": 832,
+              "y": 254
+            },
+            {
+              "x": 832,
+              "y": 330
+            },
+            {
+              "x": 832,
+              "y": 406
+            }
+          ]
+        }
+      ],
+      "sha256": {
+        "mp4": "e081465cb35362fcbed6d445862ee40dbc03b9b02567f481b88157ad652e2237",
+        "webm": "8324db03181144f4acb227bd58f6be97bc4f26e02a92dd1c00052ab8cc8b9431",
+        "poster": "12182ebf4dcbb056949a5146ae22ce05bdbdb043e8421de5ef7a646c19794aa0"
+      }
+    },
+    {
+      "id": "blocked-corner",
+      "title": "Blocked Corner",
+      "subtitle": "Coverage warning example · persistent moving occlusion",
+      "hiddenFromTopBar": true,
+      "fps": 24,
+      "frameCount": 48,
+      "duration": 2,
+      "width": 1920,
+      "height": 1080,
+      "workWidth": 960,
+      "workHeight": 540,
+      "mp4": "demos/blocked-corner.mp4",
+      "webm": "demos/blocked-corner.webm",
+      "sampleIndices": [
+        1,
+        3,
+        6,
+        8,
+        10,
+        13,
+        15,
+        18,
+        20,
+        22,
+        25,
+        27,
+        30,
+        32,
+        34,
+        37,
+        39,
+        42,
+        44,
+        46
+      ],
+      "posterSampleIndex": 0,
+      "posterFrame": 1,
+      "sha256": {
+        "mp4": "649136ec11d19414a9df4ec5c07b4ecb5a56f38521bad98636560e208072a4b9",
+        "webm": "12e2f9aa39ea0afa2daec85c8223a2c048d5e277349c704748c4256cf25dd9db"
+      }
+    }
+  ]
+}

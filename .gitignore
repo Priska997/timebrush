@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-test/
+dist-capture/
+.artifacts/
+test-results/
+playwright-report/
+.DS_Store
+*.tsbuildinfo
