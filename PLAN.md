@@ -1,10 +1,10 @@
 # TimeBrush v0.1 实施计划
 
-*Paint with time. Turn 10 seconds of video into one impossible photo — an empty street from a video where the street was never empty. Runs 100% in your browser. No uploads. No generative fill.*
+Busy Street 是一段由代码绘制的 10 秒街景。TimeBrush 在浏览器里从不同帧选取像素，拼出空街。
 
 打开页面，先看到一名骑车人经过斑马线。分隔线扫过，整条街空下来。点刚才被车轮挡住的白线，右侧显示另一时刻的原帧，方框圈住同一段白线。切到 Stride Clone，选时间，刷出同一个跑者的四个姿态。用户可以对自己的短视频做同样的操作。
 
-本目录起始为空。以下是待实现的设计与验收目标，所有时延、体积和画质数字都需要实测。开发机已确认 macOS、Node 26.13.0、npm 11.20.0、Python 3.15.2、FFmpeg 9.1，含 libx264 和 libvpx-vp9。
+这份文档记录 v0.1 的原始设计和验收目标。文中的时延、体积和画质数字是目标值。当前运行和测试步骤见 [README](README.zh-CN.md)。
 
 ## 1. 架构与边界
 
